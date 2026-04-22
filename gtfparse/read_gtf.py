@@ -250,10 +250,7 @@ def read_gtf(
 
         def wrap_to_always_accept_none(f):
             def wrapped_fn(x):
-                if x is None or x == "":
-                    return None
-                else:
-                    return f(x)
+                pass
 
             return wrapped_fn
 
